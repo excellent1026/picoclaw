@@ -582,7 +582,7 @@ Some providers (like Zhipu) have content filtering. Try rephrasing your query or
 This happens when another instance of the bot is running. Make sure only one `picoclaw gateway` is running at a time.
 
 ---
-
+-新增微信群二维码
 ## 📝 API Key Comparison
 
 | Service | Free Tier | Use Case |
